@@ -15,14 +15,14 @@ dependencies:
   flutter:
     sdk: flutter
   plugin_platform_interface: ^2.1.8
-  url_launcher: ^6.2.5  
-  devicelocale: ^0.7.1
-  device_info_plus: ^9.1.1
+  url_launcher: ^6.3.1
+  devicelocale: ^0.8.1
+  device_info_plus: ^11.2.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
+  flutter_lints: ^5.0.0
 
 flutter:
   assets:
